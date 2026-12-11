@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | SmartGram Bhayale</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="auth-body">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="/"><img src="https://share.google/images/Getou2SyrDv5A5k70" alt="Bhayale" width="28" height="28" class="rounded-circle me-2" /> SmartGram Bhayale</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about.html">About Village</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/schemes.html">Schemes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/complaints.html">Complaints</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="btn btn-success" href="/login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container py-5">
+        <div class="text-center mb-4">
+            <div class="brand-logo mb-2"><i class="fa-solid fa-leaf"></i></div>
+            <h2 class="fw-bold text-success">Member Registration</h2>
+            <p class="text-muted">Bhayale Village Resident Registration</p>
+        </div>
+
+        <form id="registerForm" class="row g-3 bg-white p-4 rounded shadow-sm">
+            <div class="col-md-6"><label class="form-label">Full Name</label><input class="form-control" name="fullName" required /></div>
+            <div class="col-md-3"><label class="form-label">Gender</label><select class="form-select" name="gender"><option>Male</option><option>Female</option><option>Other</option></select></div>
+            <div class="col-md-3"><label class="form-label">Date of Birth</label><input type="date" class="form-control" name="dateOfBirth" /></div>
+            <div class="col-md-2"><label class="form-label">Age</label><input type="number" class="form-control" name="age" /></div>
+            <div class="col-md-3"><label class="form-label">Mobile Number</label><input class="form-control" name="mobileNumber" required /></div>
+            <div class="col-md-3"><label class="form-label">Email</label><input type="email" class="form-control" name="email" /></div>
+            <div class="col-md-2"><label class="form-label">Ward Number</label><input type="number" class="form-control" name="wardNumber" /></div>
+            <div class="col-md-2"><label class="form-label">House Number</label><input class="form-control" name="houseNumber" /></div>
+            <div class="col-12"><label class="form-label">Address</label><textarea class="form-control" name="address" rows="2"></textarea></div>
+
+            <div class="col-md-3"><label class="form-label">Family ID</label><input class="form-control" name="familyId" /></div>
+            <div class="col-md-3"><label class="form-label">Family Members</label><input type="number" class="form-control" name="numberOfFamilyMembers" /></div>
+            <div class="col-md-2"><label class="form-label">Women</label><input type="number" class="form-control" name="numberOfWomen" /></div>
+            <div class="col-md-2"><label class="form-label">Children</label><input type="number" class="form-control" name="numberOfChildren" /></div>
+            <div class="col-md-2"><label class="form-label">Senior Citizens</label><input type="number" class="form-control" name="numberOfSeniorCitizens" /></div>
+
+            <div class="col-md-3"><label class="form-label">Occupation</label><select class="form-select" name="occupation"><option>Farmer</option><option>Student</option><option>Employee</option><option>Business</option><option>Homemaker</option><option>Senior Citizen</option><option>Other</option></select></div>
+            <div class="col-md-3"><label class="form-label">Is Farmer?</label><select class="form-select" name="isFarmer"><option value="true">Yes</option><option value="false">No</option></select></div>
+            <div class="col-md-2"><label class="form-label">Land Area</label><input class="form-control" name="landArea" /></div>
+            <div class="col-md-2"><label class="form-label">Land Type</label><input class="form-control" name="landType" /></div>
+            <div class="col-md-2"><label class="form-label">Soil Type</label><input class="form-control" name="soilType" /></div>
+            <div class="col-md-2"><label class="form-label">Irrigation</label><input class="form-control" name="irrigationType" /></div>
+            <div class="col-md-3"><label class="form-label">Current Crop</label><input class="form-control" name="currentCrop" /></div>
+
+            <div class="col-md-4"><label class="form-label">Username / Mobile</label><input class="form-control" name="username" required /></div>
+            <div class="col-md-4"><label class="form-label">Password</label><input type="password" class="form-control" name="password" required /></div>
+            <div class="col-md-4"><label class="form-label">Confirm Password</label><input type="password" class="form-control" name="confirmPassword" required /></div>
+
+            <div class="col-12 d-flex justify-content-between align-items-center">
+                <a href="/login.html" class="text-success text-decoration-none">Back to Login</a>
+                <button type="submit" class="btn btn-success px-4">Submit Registration</button>
+            </div>
+            <div id="registerMessage" class="col-12 small"></div>
+        </form>
+    </div>
+
+    <script src="/js/auth.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
